@@ -43,10 +43,10 @@ cd FRIDAY
 
 ### 2. Create and Activate Virtual Environment
 Windows:
-
+``` python
 python -m venv venv
 venv\Scripts\activate
-
+```
 macOS/Linux:
 
 python3 -m venv venv
